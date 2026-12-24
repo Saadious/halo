@@ -7,13 +7,15 @@ Spotify, Apple Music, YouTube and internet radio, always one glance away.
 
 <img src="images/bar.png" alt="The Halo bar: cover, title, controls, volume and search" width="880">
 
+Press <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>H</kbd> to open it, or pick your own shortcut.
+
 </div>
 
 ## What it does
 
 - **One bar for everything.** Search, play and queue music from Spotify, Apple Music and YouTube, or listen to any internet radio. It hides by itself and comes back when your mouse rests at the edge of the screen.
 - **A full screen view.** Synced lyrics, the queue, album covers and a background that moves with the music.
-- **Made for games.** A shortcut opens Halo over your game, new songs announce themselves, and soft lights around the screen follow the music, the game or the colors on screen.
+- **Made for games.** <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>H</kbd> opens Halo anywhere, even over your game, new songs announce themselves, and soft lights around the screen follow the music, the game or the colors on screen.
 - **A music journal.** What you listened to, day by day, in the colors of the covers. It stays on your PC.
 
 <img src="images/full-screen.jpg" alt="The full screen view, with the queue, the albums and the lyrics">
@@ -38,7 +40,8 @@ A new song says hello, even in a game
 
 1. Download the latest **Halo zip** from the [Releases](../../releases/latest) page.
 2. Right-click it, then **Extract All**, and put the folder where it will stay.
-3. Open `HaloDesktop.exe`. The `README.txt` beside it explains how to connect Spotify, Apple Music and YouTube.
+3. Open `HaloDesktop.exe`, and choose the shortcut that opens Halo: **Ctrl + Alt + H**, unless you prefer another one.
+4. The `README.txt` beside it explains how to connect Spotify, Apple Music and YouTube.
 
 > Windows may say "Windows protected your PC", because the app doesn't have a paid certificate. If you trust it, click **More info**, then **Run anyway**.
 
