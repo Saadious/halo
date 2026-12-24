@@ -45,13 +45,30 @@ A new song says hello, even in a game
 
 > Windows may say "Windows protected your PC", because the app doesn't have a paid certificate. If you trust it, click **More info**, then **Run anyway**.
 
-**You need** Windows 11 or an up-to-date Windows 10, 64-bit. For Spotify: its desktop app, and a Premium account to connect the search, the likes and the queue. For Apple Music: a subscription, or only an excerpt of each song plays; its app isn't needed.
+**You need** Windows 11 or an up-to-date Windows 10, 64-bit. Halo is free.
+
+## Connect your music
+
+Open the search with the magnifier, then pick a logo. Halo shows the steps the first time.
+
+| | What you need | Good to know |
+|---|---|---|
+| **Spotify** | The Spotify app, and a Premium account to create your own free Client ID | Without connecting, play, pause and next still work |
+| **Apple Music** | A subscription, or only an excerpt of each song plays | The Apple Music app isn't needed |
+| **YouTube** | Nothing to play a link; your own free key to search by name | 100 searches a day, set by Google |
+| **Radio** | The link of the stream | Add it with the **+** button |
 
 > Apple Music plays through Apple's own website, in a way Apple didn't plan: a change there can break it until the next update.
 
+## Keys in the full screen view
+
+<kbd>Space</kbd> play or pause · <kbd>←</kbd> <kbd>→</kbd> previous or next · <kbd>↑</kbd> <kbd>↓</kbd> volume · <kbd>M</kbd> mute · <kbd>L</kbd> lyrics · <kbd>J</kbd> journal · <kbd>F</kbd> full screen
+
 ## Updates
 
-Halo tells you when a new version is out, and installs it in one click. Every version is signed: Halo refuses anything that doesn't come from its author.
+Halo tells you when a new version is out, and installs it in one click. You can also look for one yourself: settings, **General**, **Check now**. Your settings, accounts, likes and radios are kept.
+
+Every version is signed: Halo refuses anything that doesn't come from its author.
 
 ## Privacy
 
@@ -59,6 +76,12 @@ Halo tells you when a new version is out, and installs it in one click. Every ve
 - You sign in to Apple Music on Apple's own page: Halo never sees your password.
 - Halo talks to the services you use, to LRCLIB for lyrics, to Apple for covers and video excerpts, and to GitHub once a day for updates.
 - The colors of your screen and the sound of your game are read on your PC only: nothing is recorded or sent.
+
+## Something wrong?
+
+Tell what happened in the [Issues](../../issues), with your version of Halo: it's in the settings, **General**. Never post your keys or your `HaloRs` folder there.
+
+**To uninstall:** turn off **Start with Windows** in the settings, quit Halo from its icon near the clock, then delete its folder and `%LOCALAPPDATA%\HaloRs`.
 
 ---
 
