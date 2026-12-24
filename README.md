@@ -83,6 +83,10 @@ Tell what happened in the [Issues](../../issues), with your version of Halo: it'
 
 **To uninstall:** turn off **Start with Windows** in the settings, quit Halo from its icon near the clock, then delete its folder and `%LOCALAPPDATA%\HaloRs`.
 
+## Credits
+
+The Apple Music integration is based on an idea from [Neon Player](https://github.com/JustH04X/neon-player), by [JustH04X](https://github.com/JustH04X): playing music through Apple's own web player, in a hidden page. Thank you!
+
 ---
 
 <div align="center">
