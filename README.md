@@ -13,7 +13,7 @@ Press <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>H</kbd> to open it, or pick your o
 
 ## What it does
 
-- **One bar for everything.** Search, play and queue music from Spotify, Apple Music and YouTube, or listen to any internet radio. Like songs with the heart. The bar hides by itself, comes back when your mouse rests at the edge of the screen, and goes where you drag it.
+- **One bar for everything.** Search, play and queue music from Spotify, Apple Music and YouTube, or listen to any internet radio. Like songs with the heart, even from the search. The bar hides by itself, comes back when your mouse rests at the edge of the screen, and goes where you drag it.
 - **A full screen view.** Synced lyrics, the queue, album covers and a background that moves with the music.
 - **Made for games.** <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>H</kbd> opens Halo anywhere, even over your game, new songs announce themselves where you want on the screen, and soft lights around the screen follow the music, the game or the colors on screen.
 - **A music journal.** What you listened to, day by day, in the colors of the covers. It stays on your PC.
