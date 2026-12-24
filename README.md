@@ -13,9 +13,9 @@ Press <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>H</kbd> to open it, or pick your o
 
 ## What it does
 
-- **One bar for everything.** Search, play and queue music from Spotify, Apple Music and YouTube, or listen to any internet radio. It hides by itself and comes back when your mouse rests at the edge of the screen.
+- **One bar for everything.** Search, play and queue music from Spotify, Apple Music and YouTube, or listen to any internet radio. Like songs with the heart. The bar hides by itself, comes back when your mouse rests at the edge of the screen, and goes where you drag it.
 - **A full screen view.** Synced lyrics, the queue, album covers and a background that moves with the music.
-- **Made for games.** <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>H</kbd> opens Halo anywhere, even over your game, new songs announce themselves, and soft lights around the screen follow the music, the game or the colors on screen.
+- **Made for games.** <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>H</kbd> opens Halo anywhere, even over your game, new songs announce themselves where you want on the screen, and soft lights around the screen follow the music, the game or the colors on screen.
 - **A music journal.** What you listened to, day by day, in the colors of the covers. It stays on your PC.
 
 <img src="images/full-screen.jpg" alt="The full screen view, with the queue, the albums and the lyrics">
@@ -54,7 +54,7 @@ Open the search with the magnifier, then pick a logo. Halo shows the steps the f
 | | What you need | Good to know |
 |---|---|---|
 | **Spotify** | The Spotify app, and a Premium account to create your own free Client ID | Without connecting, play, pause and next still work |
-| **Apple Music** | A subscription, or only an excerpt of each song plays | The Apple Music app isn't needed |
+| **Apple Music** | A subscription, or only an excerpt of each song plays | The Apple Music app isn't needed. The heart changes your favorites at Apple |
 | **YouTube** | Nothing to play a link; your own free key to search by name | 100 searches a day, set by Google |
 | **Radio** | The link of the stream | Add it with the **+** button |
 
