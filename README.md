@@ -16,9 +16,10 @@ Press <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>H</kbd> to open it, or pick your o
 - **One bar for everything.** Search, play and queue music from Spotify, Apple Music and YouTube, or listen to any internet radio. Like songs with the heart, even from the search. The bar hides by itself, comes back when your mouse rests at the edge of the screen, and goes where you drag it.
 - **Music that goes on.** Songs fade into each other, and a right click on a song starts a radio of songs like it. The queue shows what comes next, to play, reorder or take out, and **Mix** puts it in an order that flows, by tempo and energy. Paste a link in the search, and it plays at once.
 - **Your moods.** Gather songs under a name, such as Chill, Drive or Hype, and start them on Spotify, Apple Music or YouTube. Halo can add songs like yours, and learns which ones you like.
-- **Listen together.** Open a room, send its code, and every song starts for everyone at the same time, each on their own service and account.
+- **Listen together.** Open a room, send its code, and every song starts for everyone at the same time, each on their own service and account. Everyone can add songs, and the host can let a friend choose the music.
+- **Friends.** See what they listen to from the bar, and join them with one click.
 - **A full screen view.** Synced lyrics, the queue, album covers and a background that moves with the music.
-- **Made for games.** <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>H</kbd> opens Halo anywhere, even over your game, new songs announce themselves where you want on the screen, and soft lights around the screen follow the music, the game or the colors on screen. The music can go lower when someone talks in Discord or TeamSpeak.
+- **Made for games.** <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>H</kbd> opens Halo anywhere, even over your game, new songs announce themselves where you want on the screen, and soft lights around the screen follow the music, the game or the colors on screen. In FiveM, they follow the music of the server. The music can go lower when someone talks in Discord or TeamSpeak.
 - **A music journal.** What you listened to, day by day, in the colors of the covers. It stays on your PC.
 
 <img src="images/full-screen.jpg" alt="The full screen view, with the queue, the albums and the lyrics">
@@ -45,6 +46,11 @@ Press <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>H</kbd> to open it, or pick your o
 <div align="center">
 <img src="images/room.png" alt="Three people listening together, each on their own service" width="760"><br>
 Listening together, each on their own service
+</div>
+
+<div align="center">
+<img src="images/friends.png" alt="The friends, and what each of them listens to" width="760"><br>
+Your friends, and what they listen to
 </div>
 
 <div align="center">
@@ -92,6 +98,7 @@ Every version is signed: Halo refuses anything that doesn't come from its author
 - You sign in to Apple Music on Apple's own page: Halo never sees your password.
 - Halo talks to the services you use, to LRCLIB for lyrics, to Apple for covers and video excerpts, and to GitHub once a day for updates. When you start a radio in Spotify or Apple Music, the name of the artist goes to Deezer, which tells similar artists. With Mix on, the titles and artists of the queue go there too, for their tempo; and when you ask for more songs in a mood, its name and a few of its songs.
 - When you listen together, no sound is sent: only the song, the time it starts, your names and your services, locked with the code of the room. They go through a free relay, ntfy.sh, which sees your IP address, like the time servers of Cloudflare and Microsoft that keep everyone in step.
+- Friends are added only when both accept. They see the song you listen to, unless you turn it off in the settings, **General**. It goes through the same relay, locked, and Halo stays connected to it once you have a friend.
 - To lower the music when someone talks, Halo looks for the pitch of a voice in the sound of your Discord or TeamSpeak call, on your PC only: nothing is understood, recorded or sent.
 - The colors of your screen and the sound of your game are read on your PC only: nothing is recorded or sent.
 
