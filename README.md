@@ -19,7 +19,7 @@ Press <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>H</kbd> to open it, or pick your o
 - **Listen together.** Open a room, send its code, and every song starts for everyone at the same time, each on their own service and account. Everyone can add songs, and the host can let a friend choose the music.
 - **Friends.** See what they listen to from the bar, and join them with one click.
 - **A full screen view.** Synced lyrics, the queue, album covers and a background that moves with the music.
-- **Made for games.** <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>H</kbd> opens Halo anywhere, even over your game, new songs announce themselves where you want on the screen, and soft lights around the screen follow the music, the game or the colors on screen. In FiveM, they follow the music of the server. The music can go lower when someone talks in Discord or TeamSpeak.
+- **Made for games.** <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>H</kbd> opens Halo anywhere, even over your game, new songs announce themselves where you want on the screen, and soft lights around the screen follow the music, the game or the colors on screen. In FiveM, they follow the music of the server when there is some, and yours otherwise. The music can go lower when someone talks in Discord or TeamSpeak.
 - **A music journal.** What you listened to, day by day, in the colors of the covers. It stays on your PC.
 
 <img src="images/full-screen.jpg" alt="The full screen view, with the queue, the albums and the lyrics">
@@ -34,8 +34,8 @@ Press <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>H</kbd> to open it, or pick your o
 <td align="center">Your month in colors</td>
 </tr>
 <tr>
-<td><img src="images/mix.png" alt="The queue with Mix on: the tempo of each song shows"></td>
-<td><img src="images/mood.png" alt="A mood, with your songs and those added by Halo"></td>
+<td><img src="images/queue-in-order.png" alt="The queue with Mix on: the tempo of each song shows"></td>
+<td><img src="images/mood-chill.png" alt="A mood, with your songs and those added by Halo"></td>
 </tr>
 <tr>
 <td align="center">What comes next, in an order that flows</td>
