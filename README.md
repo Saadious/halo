@@ -14,7 +14,7 @@ Press <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>H</kbd> to open it, or pick your o
 ## What it does
 
 - **One bar for everything.** Search, play and queue music from Spotify, Apple Music and YouTube, or listen to any internet radio. Like songs with the heart, even from the search. The bar hides by itself, comes back when your mouse rests at the edge of the screen, and goes where you drag it.
-- **Music that goes on.** Songs fade into each other, and a right click on a song starts a radio of songs like it. The queue shows what comes next, to play, reorder or take out. Paste a link in the search, and it plays at once.
+- **Music that goes on.** Songs fade into each other, and a right click on a song starts a radio of songs like it. The queue shows what comes next, to play, reorder or take out, and **Mix** puts it in an order that flows, by tempo and energy. Paste a link in the search, and it plays at once.
 - **A full screen view.** Synced lyrics, the queue, album covers and a background that moves with the music.
 - **Made for games.** <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>H</kbd> opens Halo anywhere, even over your game, new songs announce themselves where you want on the screen, and soft lights around the screen follow the music, the game or the colors on screen.
 - **A music journal.** What you listened to, day by day, in the colors of the covers. It stays on your PC.
@@ -31,11 +31,11 @@ Press <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>H</kbd> to open it, or pick your o
 <td align="center">Your month in colors</td>
 </tr>
 <tr>
-<td><img src="images/queue.png" alt="The queue, opened under the bar"></td>
+<td><img src="images/mix.png" alt="The queue with Mix on: the tempo of each song shows"></td>
 <td><img src="images/pins.png" alt="Pinned items and recent searches"></td>
 </tr>
 <tr>
-<td align="center">What comes next, in your order</td>
+<td align="center">What comes next, in an order that flows</td>
 <td align="center">What you love, pinned at the top</td>
 </tr>
 </table>
@@ -83,7 +83,7 @@ Every version is signed: Halo refuses anything that doesn't come from its author
 
 - No Halo account, no ads, no tracking. Your settings, keys and journal stay on your PC.
 - You sign in to Apple Music on Apple's own page: Halo never sees your password.
-- Halo talks to the services you use, to LRCLIB for lyrics, to Apple for covers and video excerpts, and to GitHub once a day for updates. When you start a radio in Spotify or Apple Music, the name of the artist goes to Deezer, which tells similar artists.
+- Halo talks to the services you use, to LRCLIB for lyrics, to Apple for covers and video excerpts, and to GitHub once a day for updates. When you start a radio in Spotify or Apple Music, the name of the artist goes to Deezer, which tells similar artists. With Mix on, the titles and artists of the queue go there too, for their tempo.
 - The colors of your screen and the sound of your game are read on your PC only: nothing is recorded or sent.
 
 ## Something wrong?
