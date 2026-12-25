@@ -44,7 +44,7 @@ Press <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>H</kbd> to open it, or pick your o
 </table>
 
 <div align="center">
-<img src="images/room.png" alt="Three people listening together, each on their own service" width="760"><br>
+<img src="images/together.png" alt="Three people listening together, each on their own service" width="760"><br>
 Listening together, each on their own service
 </div>
 
