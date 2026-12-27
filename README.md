@@ -4,7 +4,7 @@
 
 **[Download](../../releases/latest)** &nbsp;·&nbsp; [What it does](#what-it-does) &nbsp;·&nbsp; [Connect your music](#connect-your-music) &nbsp;·&nbsp; [Privacy](#privacy)
 
-Free, for Windows 11 and an up-to-date Windows 10. Press <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>H</kbd>, and your music is there, even over your game.
+Free, for Windows 11 and an up-to-date Windows 10. Press <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>H</kbd>, and your music is there, even over your game. Or choose your own keys, or a side button of your mouse.
 
 </div>
 
